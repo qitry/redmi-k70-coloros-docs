@@ -1,0 +1,1 @@
+{"$schema":"https://openapi.vercel.sh/vercel.json","buildCommand":"npm run docs:build","framework":null,"installCommand":"npm install","outputDirectory":"docs/.vuepress/dist"}

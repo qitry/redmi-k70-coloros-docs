@@ -1,0 +1,106 @@
+// 移动端防横向溢出：长路径行内代码、表格、图片
+.theme-default-content
+  overflow-wrap break-word
+  code
+    word-break break-all
+  pre code
+    word-break normal
+  img
+    max-width 100%
+    height auto
+  table
+    display block
+    overflow-x auto
+    -webkit-overflow-scrolling touch
+    th, td
+      min-width 220px
+    img
+      max-width none
+      width 220px
+
+// GitHub 风格 Alert（GFM）
+.gfm-alert
+  padding 0.1rem 1rem
+  margin 1rem 0
+  border-left 0.25rem solid #d0d7de
+  &::before
+    display block
+    font-weight 600
+    margin 0.5rem 0
+  &.gfm-alert-note
+    &::before
+      content '说明'
+    border-left-color #0969da
+    &::before
+      color #0969da
+  &.gfm-alert-tip
+    &::before
+      content '提示'
+    border-left-color #1a7f37
+    &::before
+      color #1a7f37
+  &.gfm-alert-important
+    &::before
+      content '重要'
+    border-left-color #8250df
+    &::before
+      color #8250df
+  &.gfm-alert-warning
+    &::before
+      content '注意'
+    border-left-color #9a6700
+    &::before
+      color #9a6700
+  &.gfm-alert-caution
+    &::before
+      content '警告'
+    border-left-color #cf222e
+    &::before
+      color #cf222e
+
+// GFM 任务列表
+.task-list-item
+  list-style-type none
+  input[type='checkbox']
+    margin 0 0.4em 0.25em -1.4em
+    vertical-align middle
+
+// 侧边栏子标题不按层级缩进：正式开始刷机/先说线刷/卡刷教程 同级对齐
+.sidebar .sidebar-sub-headers .sidebar-sub-headers
+  padding-left 0
+
+// 刷机完成祝贺提示
+.celebrate-toast
+  position fixed
+  left 50%
+  top 4.5rem
+  transform translate(-50%, -1rem)
+  z-index 9999
+  display flex
+  flex-direction column
+  align-items center
+  gap 0.25rem
+  padding 0.9rem 1.6rem
+  border-radius 0.75rem
+  background #2c3e50
+  color #fff
+  box-shadow 0 8px 30px rgba(0, 0, 0, 0.25)
+  opacity 0
+  transition opacity 0.4s ease, transform 0.4s ease
+  pointer-events none
+  white-space nowrap
+  strong
+    font-size 1.1rem
+  span
+    font-size 0.9rem
+    opacity 0.85
+  &.show
+    opacity 1
+    transform translate(-50%, 0)
+
+// 内容内边距调小（须用 :not(.custom) 压过主题同名规则）
+.theme-default-content:not(.custom)
+  padding 1rem 1.25rem
+@media (max-width: 719px)
+  .theme-default-content:not(.custom)
+    padding 0.75rem 1rem

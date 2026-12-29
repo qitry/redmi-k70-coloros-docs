@@ -1,0 +1,1 @@
+{"description":"Redmi K70 ColorOS 17 刷机包付费注意事项及自助刷机教程","devDependencies":{"markdown-it-footnote":"^3.0.3","markdown-it-task-lists":"^2.1.1","vuepress":"^1.9.10"},"name":"redmi-k70-coloros-docs","scripts":{"docs:build":"vuepress build docs","docs:dev":"vuepress dev docs"},"version":"1.0.0","dependencies":{"canvas-confetti":"^1.9.3"}}

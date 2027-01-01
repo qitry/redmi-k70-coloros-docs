@@ -9,6 +9,9 @@ module.exports = {
       md.use(require('markdown-it-footnote'))
     },
   },
+  head: [
+    ['script', { defer: true, src: '/_vercel/insights/script.js' }],
+  ],
   lang: 'zh-CN',
   title: 'Redmi K70刷机包自助刷机教程',
   description: 'Redmi K70 刷机包付费注意事项及自助刷机教程',

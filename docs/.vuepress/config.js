@@ -10,6 +10,7 @@ module.exports = {
     },
   },
   head: [
+    ['script', {}, 'window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };'],
     ['script', { defer: true, src: '/_vercel/insights/script.js' }],
   ],
   lang: 'zh-CN',

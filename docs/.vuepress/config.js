@@ -28,6 +28,7 @@ module.exports = {
         collapsable: false,
         children: [
           ['/guide/#本rom的优势及亮点', '本ROM的优势及亮点'],
+          ['/guide/#已知问题', '已知问题'],
           ['/guide/#如何付费购买', '如何付费购买？'],
           {
             title: '自助刷机教程',
@@ -38,6 +39,7 @@ module.exports = {
               ['/guide/#卡刷教程', '卡刷教程'],
             ],
           },
+          ['/guide/#刷入id包', '刷入ID包'],
           ['/guide/#恢复系统app', '恢复系统App'],
           ['/guide/#可以增加体验的设置', '可以增加体验的设置'],
           ['/guide/#恭喜你-刷机成功', '恭喜你，刷机成功！'],
